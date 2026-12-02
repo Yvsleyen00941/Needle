@@ -156,4 +156,14 @@ Debug and checking:
   from the wallpaper store instead. The video keeps moving, so if a scene turns from day to night,
   set Contrast by hand.
 
+## More apps by Yorben
+
+All free and open source.
+
+- **[Veil](https://github.com/Yvsleyen00941/Veil)**: Focus app for Mac: the whole screen freezes over, except the one or two apps you work in. [Website](https://yorben.me/veil/)
+- **[Rime](https://github.com/Yvsleyen00941/Rime)**: PDF reader for Mac: only the page is left, the rest freezes over. [Website](https://yorben.me/rime/)
+- **[Tape](https://github.com/Yvsleyen00941/Tape)**: Stock ticker in the empty corner beside the Dock. [Website](https://yorben.me/tape/)
+- **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)**: Your day on one screen, for Mac and iPad. [Website](https://yorben.me/cockpit/)
+- **[Waybill](https://github.com/Yvsleyen00941/Waybill)**: A delivery game for iPad, in 3D. [Website](https://yorben.me/waybill/)
+
 MIT licence. © 2026 Yorben Vander Sleyen.
