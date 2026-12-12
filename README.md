@@ -8,7 +8,7 @@
 [![Swift](https://img.shields.io/badge/Swift-6-orange?style=flat-square&logo=swift)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2026%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/needle/)
 
-What's playing, in the empty corner beside the Dock. The cover sits next to the Dock's glass, with
+**Needle is a free, open-source now playing widget for Mac.** It shows what's playing in the empty corner beside the Dock. The cover sits next to the Dock's glass, with
 the title in the cover's own colour and the artist under it. There's no bar and no background.
 It works with anything that shows up in Control Center's Now Playing: Music, Spotify, Podcasts, a
 browser, any app that plays.
@@ -155,6 +155,11 @@ Debug and checking:
   macOS reports the default picture instead of the video, so Needle reads that Aerial's still
   from the wallpaper store instead. The video keeps moving, so if a scene turns from day to night,
   set Contrast by hand.
+
+## Guides
+
+- [How to see what's playing on your Mac](https://yorben.me/guides/now-playing-mac-desktop/)
+- [The best now playing apps for Mac, compared](https://yorben.me/guides/best-now-playing-apps-mac/)
 
 ## More apps by Yorben
 
