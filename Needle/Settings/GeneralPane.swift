@@ -4,6 +4,7 @@ struct GeneralPane: View {
     @Bindable var settings: Settings
     let model: AppModel
     @State private var launchesAtLogin = false
+    @Environment(\.openURL) private var openURL
 
     init(model: AppModel) {
         self.model = model
@@ -51,6 +52,23 @@ struct GeneralPane: View {
                     .font(.callout)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
+            }
+            Section {
+                HStack(spacing: 12) {
+                    Image(systemName: "cup.and.saucer.fill")
+                        .font(.system(size: 17))
+                        .foregroundStyle(.orange)
+                        .frame(width: 24)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Needle is free")
+                        Text("Made by one person. If you like it, you can buy me a coffee.")
+                            .font(.callout)
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer()
+                    Button("Buy me a coffee") { openURL(URL(string: "https://yorben.me/coffee/")!) }
+                }
             }
         }
         .formStyle(.grouped)

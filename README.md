@@ -22,7 +22,7 @@ same Focus design and the same fit to the Dock, with an album cover where Tape s
 
 ## Install
 
-- **Download:** get `Needle-macOS-v1.0.0.zip` from [Releases](https://github.com/Yvsleyen00941/Needle/releases/latest),
+- **Download:** get `Needle-macOS-v1.0.1.zip` from [Releases](https://github.com/Yvsleyen00941/Needle/releases/latest),
   unzip it and move Needle to Applications.
 - **Homebrew:** `brew install --cask Yvsleyen00941/tap/needle`
 
